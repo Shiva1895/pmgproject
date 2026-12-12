@@ -18,6 +18,7 @@ Smart-Task-and-Project-Management-System/
 |   |-- api-documentation.md      # REST API v1 contract & WebSocket endpoints
 |   |-- diagrams.md               # Use Case, DFD, Class & Sequence diagrams
 |   |-- ui-ux-plan.md             # Design tokens, layout shell & 6 role dashboards
+|   |-- ui-ux-screen-design.md    # Screen wireframes, interactions & implementation states
 |   |-- implementation-plan.md    # 11-phase delivery checklist
 |-- .env.example                  # Environment variables template
 |-- docker-compose.yml            # Containerized PostgreSQL, Backend & Frontend (Phase 11)
@@ -32,4 +33,5 @@ Smart-Task-and-Project-Management-System/
 - [System Diagrams (Use Case, DFD, Class, Sequence)](docs/diagrams.md)
 - [UI/UX Design Plan](docs/ui-ux-plan.md)
 - [Interactive Design System (Light & Dark Mode)](docs/design-system.html)
+- [UI/UX Screen Design Specification](docs/ui-ux-screen-design.md)
 - [11-Phase Implementation Plan](docs/implementation-plan.md)
