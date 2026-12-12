@@ -31,4 +31,5 @@ Smart-Task-and-Project-Management-System/
 - [API Documentation](docs/api-documentation.md)
 - [System Diagrams (Use Case, DFD, Class, Sequence)](docs/diagrams.md)
 - [UI/UX Design Plan](docs/ui-ux-plan.md)
+- [Interactive Design System (Light & Dark Mode)](docs/design-system.html)
 - [11-Phase Implementation Plan](docs/implementation-plan.md)
