@@ -1,10 +1,25 @@
 import React from 'react';
-import { AlertTriangle, Inbox, RefreshCw } from 'lucide-react';
+import { AlertTriangle, Inbox, Loader2, RefreshCw } from 'lucide-react';
 import { Button } from './Button';
 import { Card } from './Card';
 
+export const LoadingPreloader: React.FC = () => (
+  <div
+    role="status"
+    aria-live="polite"
+    className="flex min-h-[60vh] flex-col items-center justify-center gap-4 px-6 text-center"
+  >
+    <Loader2 className="h-9 w-9 animate-spin text-blue-600" aria-hidden="true" />
+    <div>
+      <p className="text-sm font-semibold text-slate-900 dark:text-slate-100">SmartTask</p>
+      <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">Loading your workspace...</p>
+    </div>
+    <span className="sr-only">Loading your workspace</span>
+  </div>
+);
+
 export const LoadingSkeleton: React.FC<{ rows?: number }> = ({ rows = 4 }) => (
-  <div className="space-y-3 animate-pulse">
+  <div role="status" aria-label="Loading data" className="space-y-3 animate-pulse">
     {Array.from({ length: rows }).map((_, idx) => (
       <div
         key={idx}

@@ -5,6 +5,7 @@ import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { ThemeProvider } from '@/context/ThemeContext';
 import { ToastProvider } from '@/context/ToastContext';
 import { AuthProvider } from '@/context/AuthContext';
+import { LoadingPreloader, LoadingSkeleton } from '@/components/ui/StateViews';
 import { LoginPage } from '@/pages/auth/LoginPage';
 import { LandingPage } from '@/pages/public/LandingPage';
 
@@ -24,6 +25,16 @@ function renderWithProviders(ui: React.ReactElement) {
 }
 
 describe('SmartTask Frontend Core Tests', () => {
+  it('announces page loading accessibly', () => {
+    render(<LoadingPreloader />);
+    expect(screen.getByRole('status')).toHaveTextContent(/Loading your workspace/i);
+  });
+
+  it('announces data loading accessibly', () => {
+    render(<LoadingSkeleton />);
+    expect(screen.getByRole('status', { name: /Loading data/i })).toBeInTheDocument();
+  });
+
   it('renders LandingPage enterprise hero and navigation CTAs', () => {
     renderWithProviders(<LandingPage />);
     expect(screen.getByText(/Align Teams, Ship Faster, Govern Every Milestone/i)).toBeInTheDocument();
